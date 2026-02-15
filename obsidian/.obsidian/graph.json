@@ -1,0 +1,58 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:\"Social database\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 16711680
+      }
+    },
+    {
+      "query": "path:\"foss & projs\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 65280
+      }
+    },
+    {
+      "query": "path: research  ",
+      "color": {
+        "a": 1,
+        "rgb": 255
+      }
+    },
+    {
+      "query": "path:\"CS refs\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 16711901
+      }
+    },
+    {
+      "query": "path:undergrad  ",
+      "color": {
+        "a": 1,
+        "rgb": 65450
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": true,
+  "textFadeMultiplier": -1.2,
+  "nodeSizeMultiplier": 1.96042887369792,
+  "lineSizeMultiplier": 2.77709554036458,
+  "collapse-forces": false,
+  "centerStrength": 0.395833333333333,
+  "repelStrength": 14.8958333333333,
+  "linkStrength": 1,
+  "linkDistance": 30,
+  "scale": 0.1728638455614696,
+  "close": true
+}

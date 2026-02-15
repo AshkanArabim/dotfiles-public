@@ -1,0 +1,2 @@
+keybind = cmd+opt+left=previous_tab
+keybind = cmd+opt+right=next_tab

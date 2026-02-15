@@ -1,0 +1,334 @@
+{
+	" security.workspace.trust.enabled ": false,
+	"editor.renderWhitespace": "none",
+	"liveServer.settings.donotShowInfoMsg": true,
+	"security.workspace.trust.untrustedFiles": "open",
+	"workbench.startupEditor": "none",
+	"javascript.updateImportsOnFileMove.enabled": "always",
+	"editor.codeActionsOnSave": {
+		"source.fixAll.eslint": "explicit"
+	},
+	"eslint.validate": ["javascript"],
+	"[html]": {
+		"editor.defaultFormatter": "vscode.html-language-features"
+	},
+	"[javascript]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"editor.minimap.enabled": false,
+	"todohighlight.isEnable": true,
+	"prettier.printWidth": 100,
+	"output.smartScroll.enabled": false,
+	"java.foldingRange.enabled": false,
+	"editor.accessibilitySupport": "off",
+	"todohighlight.include": [
+		"**/*.js",
+		"**/*.jsx",
+		"**/*.ts",
+		"**/*.tsx",
+		"**/*.html",
+		"**/*.php",
+		"**/*.css",
+		"**/*.scss"
+	],
+	"todohighlight.keywords": [
+		{
+			"text": "ques:",
+			"color": "#000000",
+			"backgroundColor": "#00ff00",
+			"overviewRulerColor": "grey"
+		},
+		{
+			"text": "ans:",
+			"color": "#000000",
+			"backgroundColor": "#00a000",
+			"overviewRulerColor": "grey"
+		},
+		{
+			"text": "cmt:",
+			"color": "#ffffff",
+			"backgroundColor": "#a52a2a",
+			"overviewRulerColor": "grey"
+		},
+		{
+			"text": "note:",
+			"color": "#000000",
+			"backgroundColor": "#ffa500",
+			"overviewRulerColor": "grey"
+		},
+		{
+			"text": "sus:",
+			"color": "#000000",
+			"backgroundColor": "#00aaff",
+			"overviewRulerColor": "grey"
+		},
+		{
+			"text": "DEBUG",
+			"color": "#000000",
+			"backgroundColor": "#dddd23",
+			"overviewRulerColor": "grey"
+		},
+		{
+			"text": "debug",
+			"color": "#000000",
+			"backgroundColor": "#dddd23",
+			"overviewRulerColor": "grey"
+		},
+		{
+			"text": "// alt",
+			"color": "#000000",
+			"backgroundColor": "pink",
+			"overviewRulerColor": "grey"
+		},
+		{
+			"text": "// tsk",
+			"color": "#000000",
+			"backgroundColor": "grey",
+			"overviewRulerColor": "red"
+		},
+		{
+			"text": "-alt",
+			"color": "#ffffff",
+			"backgroundColor": "purple",
+			"overviewRulerColor": "grey"
+		},
+		{
+			"text": " \\\\",
+			"color": "#ffffff",
+			"backgroundColor": "black",
+			"overviewRulerColor": "grey"
+		},
+		{
+			"text": "CLOGGED",
+			"color": "#ffffff",
+			"backgroundColor": "red",
+			"overviewRulerColor": "grey"
+		},
+		{
+			"text": ">< ",
+			"color": "#ffffff",
+			"backgroundColor": "red",
+			"overviewRulerColor": "grey"
+		},
+		{
+			"text": ">><<",
+			"color": "#ffffff",
+			"backgroundColor": "#aa0000",
+			"overviewRulerColor": "grey"
+		},
+		{
+			"text": "WAITING",
+			"color": "#000000",
+			"backgroundColor": "yellow",
+			"overviewRulerColor": "grey"
+		},
+		{
+			"text": "|| ",
+			"color": "#000000",
+			"backgroundColor": "yellow",
+			"overviewRulerColor": "grey"
+		},
+		{
+			"text": "yy ",
+			"color": "#000000",
+			"backgroundColor": "#aaaaff",
+			"overviewRulerColor": "grey"
+		},
+		{
+			"text": "READY",
+			"color": "#ffffff",
+			"backgroundColor": "green",
+			"overviewRulerColor": "grey"
+		},
+		{
+			"text": "<< ",
+			"color": "#ffffff",
+			"backgroundColor": "green",
+			"overviewRulerColor": "grey"
+		},
+		{
+			"text": "ACTIVE",
+			"color": "#ffffff",
+			"backgroundColor": "blue",
+			"overviewRulerColor": "grey"
+		},
+		{
+			"text": "RUNNING",
+			"color": "#ffffff",
+			"backgroundColor": "orange",
+			"overviewRulerColor": "grey"
+		},
+		{
+			"text": ">> ",
+			"color": "#ffffff",
+			"backgroundColor": "orange",
+			"overviewRulerColor": "grey"
+		}
+		// {
+		// 	"text": "|| ",
+		// 	"color": "#ffffff",
+		// 	"backgroundColor": "orange",
+		// 	"overviewRulerColor": "grey"
+		// },
+		// {
+		// 	"text": "|| alt",
+		// 	"color": "#ffffff",
+		// 	"backgroundColor": "orange",
+		// 	"overviewRulerColor": "grey"
+		// }
+	],
+	"window.autoDetectColorScheme": true,
+	"debug.javascript.autoAttachFilter": "smart",
+	"latex-workshop.latex.autoBuild.run": "never",
+	"terminal.integrated.gpuAcceleration": "on",
+	"[python]": {
+		"editor.formatOnType": true,
+		"editor.defaultFormatter": "ms-python.black-formatter"
+	},
+	"java.debug.settings.onBuildFailureProceed": true,
+	"[scss]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"[jsonc]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"[css]": {
+		"editor.defaultFormatter": "vscode.css-language-features"
+	},
+	"[javascriptreact]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"explorer.confirmDragAndDrop": false,
+	"explorer.confirmDelete": false,
+	"notebook.lineNumbers": "on",
+	"prettier.useTabs": true,
+	"notebook.output.scrolling": true,
+	"redhat.telemetry.enabled": true,
+	"[cpp]": {
+		"editor.wordBasedSuggestions": "off",
+		"editor.suggest.insertMode": "replace",
+		"editor.semanticHighlighting.enabled": true
+	},
+	"C_Cpp.default.compilerPath": "/usr/bin/",
+	"C_Cpp.clang_format_fallbackStyle": "{ BasedOnStyle: Google, IndentWidth: 2 }",
+	"[json]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"git.openRepositoryInParentFolders": "never",
+	"MATLAB.installPath": "C:\\Program Files\\MATLAB\\R2023a",
+	"explorer.copyRelativePathSeparator": "/",
+	"cmake.configureOnOpen": false,
+	"notebook.cellToolbarLocation": {
+		"default": "right",
+		"jupyter-notebook": "left"
+	},
+	"latex-workshop.latex.autoClean.run": "onFailed",
+	"workbench.editorAssociations": {
+		"*.pdf": "default"
+	},
+	"jupyter.askForKernelRestart": false,
+	"window.openFilesInNewWindow": "on",
+	"c-cpp-flylint.flexelint.enable": false,
+	"python.formatting.provider": "none",
+	"autopep8.args": ["--index-size=2", "--max-line-length=80", "--ignore=E121"],
+	"github.copilot.enable": {
+		"*": false,
+		"plaintext": false,
+		"markdown": false,
+		"scminput": false
+	},
+	"remote.SSH.useLocalServer": false,
+	"notebook.output.wordWrap": true,
+	"window.restoreWindows": "none",
+	"C_Cpp.default.includePath": ["/opt/ti/msp430-gcc/include/"],
+	"todohighlight.defaultStyle": {},
+	"editor.acceptSuggestionOnEnter": "off",
+	"editor.rulers": [80],
+	"editor.defaultFormatter": "esbenp.prettier-vscode",
+	"mesonbuild.downloadLanguageServer": true,
+	"workbench.colorTheme": "Default Light Modern",
+	"debug.onTaskErrors": "abort",
+	"java.configuration.runtimes": [],
+	"vim.useCtrlKeys": false,
+	"haskell.manageHLS": "GHCup",
+	"[java]": {
+		"editor.defaultFormatter": "redhat.java"
+	},
+	"codeium.enableConfig": {
+		"*": true,
+		"python": false
+	},
+	"haskell.toolchain": {
+		"ghc": "9.6.5"
+	},
+	"haskell.ghcupExecutablePath": "/usr/bin/ghcup",
+	"haskell.serverEnvironment": {
+		"PATH": "${HOME}/.ghcup/bin:$PATH"
+	},
+	"github.copilot.editor.enableAutoCompletions": true,
+	"cSpell.userWords": ["ashkan", "skillset", "UTEP"],
+	"editor.formatOnSave": true,
+	"makefile.configureOnOpen": true,
+	"github.copilot.chat.edits.enabled": false,
+	"window.customTitleBarVisibility": "auto",
+	"workbench.sideBar.location": "right",
+	"[dart]": {
+		"editor.formatOnSave": true,
+		"editor.formatOnType": true,
+		"editor.rulers": [80],
+		"editor.selectionHighlight": false,
+		"editor.tabCompletion": "onlySnippets",
+		"editor.wordBasedSuggestions": "off"
+	},
+	"dart.flutterHotReloadOnSave": "all",
+	"editor.inlayHints.enabled": "offUnlessPressed",
+	"codeium.disableSupercomplete": true,
+	"codeium.enableInComments": false,
+	"terminal.integrated.env.linux": {},
+	"terminal.integrated.inheritEnv": false,
+	"dart.addSdkToTerminalPath": false,
+	"terminal.integrated.commandsToSkipShell": ["matlab.interrupt"],
+	"roo-cline.allowedCommands": [
+		"npm test",
+		"npm install",
+		"tsc",
+		"git log",
+		"git diff",
+		"git show"
+	],
+	"files.autoSave": "afterDelay",
+	"window.commandCenter": false,
+	"workbench.layoutControl.enabled": false,
+	"window.menuBarVisibility": "toggle",
+	"editor.tabSize": 2,
+	"editor.multiCursorModifier": "ctrlCmd",
+	"window.titleBarStyle": "native",
+	"docker.extension.enableComposeLanguageServer": false,
+	"[go]": {
+		"editor.insertSpaces": true,
+		"editor.formatOnSave": true,
+		"editor.defaultFormatter": "golang.go"
+	},
+	"terminal.integrated.enableMultiLinePasteWarning": "never",
+	"[dockercompose]": {
+		"editor.insertSpaces": true,
+		"editor.tabSize": 2,
+		"editor.autoIndent": "advanced",
+		"editor.quickSuggestions": {
+			"other": true,
+			"comments": false,
+			"strings": true
+		},
+		"editor.defaultFormatter": "redhat.vscode-yaml"
+	},
+	"[github-actions-workflow]": {
+		"editor.defaultFormatter": "redhat.vscode-yaml"
+	},
+	"gitlens.ai.model": "vscode",
+	"gitlens.ai.vscode.model": "copilot:gpt-4.1",
+	"python.analysis.typeCheckingMode": "standard",
+	"chat.mcp.gallery.enabled": true,
+	"roo-cline.deniedCommands": [],
+	"go.toolsManagement.autoUpdate": true,
+	"terminal.integrated.stickyScroll.enabled": false
+}

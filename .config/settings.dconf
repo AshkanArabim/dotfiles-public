@@ -1,0 +1,931 @@
+[ca/desrt/dconf-editor]
+saved-pathbar-path='/org/gnome/desktop/wm/keybindings/move-to-workspace-9'
+saved-view='/org/gnome/desktop/wm/keybindings/'
+show-warning=false
+window-height=852
+window-is-maximized=false
+window-width=1009
+
+[com/github/FontManager/FontManager]
+browse-pane-position=54.94736842105263
+browse-preview-visible=false
+is-maximized=false
+mode='browse'
+window-size=(1504, 982)
+
+[com/github/FontManager/FontViewer]
+is-maximized=false
+window-size=(1215, 758)
+
+[com/github/akiraux/akira]
+left-paned=357
+pos-x=0
+pos-y=0
+recently-opened=@as []
+right-paned=1341
+version='0.0.16'
+window-height=1019
+window-width=1920
+
+[org/gnome/Characters]
+recent-characters=['👀', '😏', '🤯', '😒', '✅', '🥇', '😛', '😬', '🙂', '😄']
+
+[org/gnome/Connections]
+first-run=false
+
+[org/gnome/Console]
+font-scale=1.0
+last-window-maximised=false
+last-window-size=(1337, 746)
+theme='auto'
+
+[org/gnome/Disks]
+image-dir-uri='file:///home/ashkan/Documents'
+
+[org/gnome/Extensions]
+window-height=961
+window-width=1175
+
+[org/gnome/Fractal/Stable]
+current-session='2b302afb-1e01-4df2-9a7e-effa75e14372'
+is-maximized=false
+markdown-enabled=true
+sessions='[["71b06416-d4bf-45f2-ad50-266445a3af96",{}],["2b302afb-1e01-4df2-9a7e-effa75e14372",{}]]'
+window-height=865
+window-width=1436
+
+[org/gnome/GWeather4]
+temperature-unit='fahrenheit'
+
+[org/gnome/Loupe]
+show-properties=false
+
+[org/gnome/Snapshot]
+capture-mode='picture'
+is-maximized=false
+last-camera-id='USB3 Video (V4L2)'
+window-height=640
+window-width=800
+
+[org/gnome/TextEditor]
+highlight-current-line=true
+last-save-directory='file:///home/ashkan/Downloads'
+restore-session=false
+right-margin-position=uint32 80
+show-grid=false
+show-line-numbers=true
+show-map=false
+show-right-margin=false
+style-scheme='Adwaita'
+style-variant='follow'
+use-system-font=false
+
+[org/gnome/Totem]
+active-plugins=['skipto', 'rotation', 'variable-rate', 'save-file', 'mpris', 'apple-trailers', 'movie-properties', 'autoload-subtitles', 'vimeo', 'open-directory', 'recent', 'screensaver', 'screenshot']
+subtitle-encoding='UTF-8'
+
+[org/gnome/Weather]
+locations=[<(uint32 2, <('El Paso', 'KELP', true, [(0.55520862566738582, -1.8566085304016371)], [(0.5542942302189735, -1.8585475562940177)])>)>]
+window-height=954
+window-maximized=false
+window-width=1591
+
+[org/gnome/baobab/ui]
+is-maximized=false
+window-size=(1084, 816)
+
+[org/gnome/builder]
+style-variant='default'
+window-maximized=true
+window-size=(1467, 920)
+
+[org/gnome/builder/editor]
+style-scheme-name='Adwaita'
+
+[org/gnome/builder/editor/language/automake]
+insert-spaces-instead-of-tabs=false
+insert-trailing-newline=true
+tab-width=8
+
+[org/gnome/builder/editor/language/blueprint]
+auto-indent=true
+insert-matching-brace=true
+insert-spaces-instead-of-tabs=true
+insert-trailing-newline=false
+overwrite-braces=true
+tab-width=2
+
+[org/gnome/builder/editor/language/c-sharp]
+insert-matching-brace=true
+insert-spaces-instead-of-tabs=false
+overwrite-braces=true
+spaces-style=['before-left-paren']
+tab-width=8
+
+[org/gnome/builder/editor/language/c]
+auto-indent=true
+indent-width=2
+insert-matching-brace=true
+insert-spaces-instead-of-tabs=true
+insert-trailing-newline=true
+overwrite-braces=true
+spaces-style=['before-left-paren']
+tab-width=8
+
+[org/gnome/builder/editor/language/chdr]
+auto-indent=true
+indent-width=2
+insert-matching-brace=true
+insert-spaces-instead-of-tabs=true
+insert-trailing-newline=true
+overwrite-braces=true
+spaces-style=['before-left-paren']
+tab-width=8
+
+[org/gnome/builder/editor/language/commonlisp]
+auto-indent=true
+insert-matching-brace=true
+insert-spaces-instead-of-tabs=true
+overwrite-braces=true
+right-margin-position=100
+tab-width=2
+
+[org/gnome/builder/editor/language/cpp]
+auto-indent=true
+insert-matching-brace=true
+insert-spaces-instead-of-tabs=true
+insert-trailing-newline=true
+overwrite-braces=true
+tab-width=4
+
+[org/gnome/builder/editor/language/css]
+insert-matching-brace=true
+insert-spaces-instead-of-tabs=true
+insert-trailing-newline=true
+overwrite-braces=true
+tab-width=2
+
+[org/gnome/builder/editor/language/gradle]
+auto-indent=true
+insert-matching-brace=true
+insert-spaces-instead-of-tabs=true
+overwrite-braces=true
+tab-width=2
+
+[org/gnome/builder/editor/language/html]
+insert-matching-brace=true
+insert-spaces-instead-of-tabs=true
+insert-trailing-newline=true
+overwrite-braces=true
+tab-width=2
+
+[org/gnome/builder/editor/language/java]
+insert-matching-brace=true
+insert-spaces-instead-of-tabs=true
+overwrite-braces=true
+tab-width=2
+
+[org/gnome/builder/editor/language/js]
+insert-matching-brace=true
+insert-spaces-instead-of-tabs=true
+insert-trailing-newline=true
+overwrite-braces=true
+tab-width=2
+
+[org/gnome/builder/editor/language/makefile]
+insert-spaces-instead-of-tabs=false
+insert-trailing-newline=true
+tab-width=8
+
+[org/gnome/builder/editor/language/markdown]
+insert-spaces-instead-of-tabs=true
+insert-trailing-newline=true
+tab-width=4
+trim-trailing-whitespace=false
+
+[org/gnome/builder/editor/language/python]
+insert-matching-brace=true
+insert-spaces-instead-of-tabs=true
+insert-trailing-newline=true
+overwrite-braces=true
+tab-width=4
+
+[org/gnome/builder/editor/language/python3]
+insert-matching-brace=true
+insert-spaces-instead-of-tabs=true
+insert-trailing-newline=true
+overwrite-braces=true
+tab-width=4
+
+[org/gnome/builder/editor/language/ruby]
+insert-matching-brace=true
+insert-spaces-instead-of-tabs=true
+insert-trailing-newline=true
+overwrite-braces=true
+tab-width=2
+
+[org/gnome/builder/editor/language/rust]
+insert-matching-brace=true
+insert-spaces-instead-of-tabs=true
+insert-trailing-newline=true
+overwrite-braces=true
+right-margin-position=100
+tab-width=4
+
+[org/gnome/builder/editor/language/vala]
+insert-matching-brace=true
+insert-spaces-instead-of-tabs=true
+insert-trailing-newline=true
+overwrite-braces=true
+tab-width=4
+
+[org/gnome/builder/editor/language/xml]
+auto-indent=true
+insert-matching-brace=true
+insert-spaces-instead-of-tabs=true
+insert-trailing-newline=true
+overwrite-braces=true
+tab-width=2
+
+[org/gnome/builder/projects/Splash]
+config-id='com.ashkanarabim.splash.json'
+
+[org/gnome/builder/projects/gnome-builder]
+config-id='org.gnome.Builder.Devel.json'
+
+[org/gnome/calculator]
+accuracy=9
+angle-units='degrees'
+base=10
+button-mode='basic'
+number-format='automatic'
+show-thousands=false
+show-zeroes=false
+source-currency=''
+source-units='degree'
+target-currency=''
+target-units='radian'
+window-maximized=false
+window-size=(360, 754)
+word-size=64
+
+[org/gnome/calendar]
+active-view='month'
+week-view-zoom-level=1.0
+window-maximized=false
+window-size=(1473, 1012)
+
+[org/gnome/cheese]
+burst-delay=1000
+camera='USB3 Video (V4L2)'
+photo-x-resolution=1920
+photo-y-resolution=1080
+video-x-resolution=1280
+video-y-resolution=720
+
+[org/gnome/clocks]
+alarms=@aa{sv} []
+timers=[{'duration': <120>, 'name': <'testing....'>}, {'duration': <1500>, 'name': <''>}, {'duration': <900>, 'name': <''>}, {'duration': <600>, 'name': <''>}, {'duration': <240>, 'name': <''>}, {'duration': <300>, 'name': <''>}]
+world-clocks=[{'location': <(uint32 2, <('Moscow', 'KPUW', true, [(0.81583476823675971, -2.043950234995239)], [(0.81563403791948774, -2.0420381046266312)])>)>}, {'location': <(uint32 2, <('London', 'CYXU', true, [(0.75107334895712896, -1.4163346879933985)], [(0.75020068433113174, -1.4180800172453927)])>)>}, {'location': <(uint32 2, <('Barcelona', 'LEBL', true, [(0.72053008704722821, 0.036070143692313643)], [(0.72227541629922254, 0.038106349517445362)])>)>}, {'location': <(uint32 2, <('Moscow', 'UUWW', true, [(0.97127572873484425, 0.65042604039431762)], [(0.97305983920281813, 0.65651530216830811)])>)>}, {'location': <(uint32 2, <('Barcelona', 'SVBC', true, [(0.17656914847785715, -1.1289371320139014)], [(0.17686002505099455, -1.1292280260403311)])>)>}]
+
+[org/gnome/clocks/state/window]
+maximized=false
+panel-id='timer'
+size=(1111, 902)
+
+[org/gnome/control-center]
+last-panel='keyboard'
+window-state=(1168, 791, true)
+
+[org/gnome/desktop/a11y/applications]
+screen-reader-enabled=false
+
+[org/gnome/desktop/app-folders]
+folder-children=['Utilities', 'YaST', 'Pardus']
+
+[org/gnome/desktop/app-folders/folders/Pardus]
+categories=['X-Pardus-Apps']
+name='X-Pardus-Apps.directory'
+translate=true
+
+[org/gnome/desktop/app-folders/folders/Utilities]
+apps=['gnome-abrt.desktop', 'gnome-system-log.desktop', 'nm-connection-editor.desktop', 'org.gnome.DejaDup.desktop', 'org.gnome.Dictionary.desktop', 'org.gnome.FileRoller.desktop', 'org.gnome.fonts.desktop', 'org.gnome.seahorse.Application.desktop', 'org.gnome.Usage.desktop', 'vinagre.desktop']
+categories=['X-GNOME-Utilities']
+excluded-apps=['org.gnome.Loupe.desktop', 'org.gnome.Logs.desktop', 'org.gnome.Console.desktop', 'org.gnome.Characters.desktop', 'org.gnome.font-viewer.desktop', 'org.gnome.Evince.desktop', 'org.gnome.baobab.desktop', 'org.gnome.DiskUtility.desktop', 'org.gnome.Connections.desktop', 'org.gnome.tweaks.desktop']
+name='X-GNOME-Utilities.directory'
+translate=true
+
+[org/gnome/desktop/app-folders/folders/YaST]
+categories=['X-SuSE-YaST']
+name='suse-yast.directory'
+translate=true
+
+[org/gnome/desktop/background]
+color-shading-type='solid'
+picture-options='zoom'
+picture-uri='file:///home/ashkan/.local/share/backgrounds/2024-06-23-10-52-06-adwaita-l.jpg'
+picture-uri-dark='file:///home/ashkan/.local/share/backgrounds/2024-06-23-10-52-06-adwaita-l.jpg'
+primary-color='#000000000000'
+secondary-color='#000000000000'
+
+[org/gnome/desktop/calendar]
+show-weekdate=false
+
+[org/gnome/desktop/datetime]
+automatic-timezone=true
+
+[org/gnome/desktop/input-sources]
+mru-sources=[('xkb', 'us')]
+sources=[('xkb', 'us')]
+
+[org/gnome/desktop/interface]
+clock-format='24h'
+clock-show-seconds=true
+clock-show-weekday=true
+color-scheme='default'
+enable-hot-corners=false
+font-antialiasing='grayscale'
+font-hinting='slight'
+locate-pointer=true
+show-battery-percentage=true
+toolkit-accessibility=false
+
+[org/gnome/desktop/notifications]
+application-children=['firefox', 'org-gnome-console', 'org-gnome-settings', 'org-gnome-software', 'gnome-power-panel', 'gnome-network-panel', 'org-gnome-nautilus', 'org-gnome-clocks', 'io-element-element', 'org-gnome-builder', 'org-telegram-desktop', 'code', 'org-gnome-texteditor', 'spotify-spotify', 'obsidian', 'org-gnome-gtg', 'org-inkscape-inkscape', 'gimp', 'com-github-ismaelmartinez-teams-for-linux', 'discord', 'org-kde-okular', 'filezilla', 'com-yuezk-qt-gpclient', 'libreoffice-writer', 'libreoffice-draw', 'org-gnome-loupe', 'emacsclient', 'wine-programs-respondus-lockdown-browser', 'texstudio', 'org-gnome-extensions-desktop', 'libreoffice-calc', 'virtualbox', 'code-url-handler', 'org-kde-kdenlive', 'org-gnome-extensions', 'libreoffice-impress', 'zoom', 'org-mozilla-thunderbird', 'brave-browser', 'spotify', 'org-gnome-evince', 'libreoffice-startcenter', 'com-usebottles-bottles', 'org-gnome-diskutility', 'p3x-onenote', 'com-spotify-client', 'localsend', 'ca-desrt-dconf-editor']
+show-banners=true
+
+[org/gnome/desktop/notifications/application/brave-browser]
+application-id='brave-browser.desktop'
+
+[org/gnome/desktop/notifications/application/ca-desrt-dconf-editor]
+application-id='ca.desrt.dconf-editor.desktop'
+
+[org/gnome/desktop/notifications/application/code-url-handler]
+application-id='code-url-handler.desktop'
+
+[org/gnome/desktop/notifications/application/code]
+application-id='code.desktop'
+
+[org/gnome/desktop/notifications/application/com-github-ismaelmartinez-teams-for-linux]
+application-id='com.github.IsmaelMartinez.teams_for_linux.desktop'
+
+[org/gnome/desktop/notifications/application/com-spotify-client]
+application-id='com.spotify.Client.desktop'
+
+[org/gnome/desktop/notifications/application/com-usebottles-bottles]
+application-id='com.usebottles.bottles.desktop'
+
+[org/gnome/desktop/notifications/application/com-yuezk-qt-gpclient]
+application-id='com.yuezk.qt.gpclient.desktop'
+
+[org/gnome/desktop/notifications/application/discord]
+application-id='discord.desktop'
+
+[org/gnome/desktop/notifications/application/emacsclient]
+application-id='emacsclient.desktop'
+
+[org/gnome/desktop/notifications/application/filezilla]
+application-id='filezilla.desktop'
+
+[org/gnome/desktop/notifications/application/firefox]
+application-id='firefox.desktop'
+
+[org/gnome/desktop/notifications/application/gimp]
+application-id='gimp.desktop'
+
+[org/gnome/desktop/notifications/application/gnome-network-panel]
+application-id='gnome-network-panel.desktop'
+
+[org/gnome/desktop/notifications/application/gnome-power-panel]
+application-id='gnome-power-panel.desktop'
+
+[org/gnome/desktop/notifications/application/io-element-element]
+application-id='io.element.Element.desktop'
+
+[org/gnome/desktop/notifications/application/libreoffice-calc]
+application-id='libreoffice-calc.desktop'
+
+[org/gnome/desktop/notifications/application/libreoffice-draw]
+application-id='libreoffice-draw.desktop'
+
+[org/gnome/desktop/notifications/application/libreoffice-impress]
+application-id='libreoffice-impress.desktop'
+
+[org/gnome/desktop/notifications/application/libreoffice-startcenter]
+application-id='libreoffice-startcenter.desktop'
+
+[org/gnome/desktop/notifications/application/libreoffice-writer]
+application-id='libreoffice-writer.desktop'
+
+[org/gnome/desktop/notifications/application/localsend]
+application-id='localsend.desktop'
+
+[org/gnome/desktop/notifications/application/obsidian]
+application-id='obsidian.desktop'
+
+[org/gnome/desktop/notifications/application/org-gnome-builder]
+application-id='org.gnome.Builder.desktop'
+
+[org/gnome/desktop/notifications/application/org-gnome-clocks]
+application-id='org.gnome.clocks.desktop'
+
+[org/gnome/desktop/notifications/application/org-gnome-console]
+application-id='org.gnome.Console.desktop'
+
+[org/gnome/desktop/notifications/application/org-gnome-diskutility]
+application-id='org.gnome.DiskUtility.desktop'
+
+[org/gnome/desktop/notifications/application/org-gnome-evince]
+application-id='org.gnome.Evince.desktop'
+
+[org/gnome/desktop/notifications/application/org-gnome-extensions-desktop]
+application-id='org.gnome.Extensions.desktop.desktop'
+
+[org/gnome/desktop/notifications/application/org-gnome-extensions]
+application-id='org.gnome.Extensions.desktop'
+
+[org/gnome/desktop/notifications/application/org-gnome-gtg]
+application-id='org.gnome.GTG.desktop'
+
+[org/gnome/desktop/notifications/application/org-gnome-loupe]
+application-id='org.gnome.Loupe.desktop'
+
+[org/gnome/desktop/notifications/application/org-gnome-nautilus]
+application-id='org.gnome.Nautilus.desktop'
+
+[org/gnome/desktop/notifications/application/org-gnome-settings]
+application-id='org.gnome.Settings.desktop'
+
+[org/gnome/desktop/notifications/application/org-gnome-software]
+application-id='org.gnome.Software.desktop'
+
+[org/gnome/desktop/notifications/application/org-gnome-texteditor]
+application-id='org.gnome.TextEditor.desktop'
+
+[org/gnome/desktop/notifications/application/org-inkscape-inkscape]
+application-id='org.inkscape.Inkscape.desktop'
+
+[org/gnome/desktop/notifications/application/org-kde-kdenlive]
+application-id='org.kde.kdenlive.desktop'
+
+[org/gnome/desktop/notifications/application/org-kde-okular]
+application-id='org.kde.okular.desktop'
+
+[org/gnome/desktop/notifications/application/org-mozilla-thunderbird]
+application-id='org.mozilla.Thunderbird.desktop'
+
+[org/gnome/desktop/notifications/application/org-telegram-desktop]
+application-id='org.telegram.desktop.desktop'
+
+[org/gnome/desktop/notifications/application/p3x-onenote]
+application-id='p3x-onenote.desktop'
+
+[org/gnome/desktop/notifications/application/spotify-spotify]
+application-id='spotify_spotify.desktop'
+
+[org/gnome/desktop/notifications/application/spotify]
+application-id='spotify.desktop'
+
+[org/gnome/desktop/notifications/application/texstudio]
+application-id='texstudio.desktop'
+
+[org/gnome/desktop/notifications/application/virtualbox]
+application-id='virtualbox.desktop'
+
+[org/gnome/desktop/notifications/application/wine-programs-respondus-lockdown-browser]
+application-id='wine-Programs-Respondus-LockDown Browser.desktop'
+
+[org/gnome/desktop/notifications/application/zoom]
+application-id='Zoom.desktop'
+
+[org/gnome/desktop/peripherals/keyboard]
+delay=uint32 332
+numlock-state=false
+repeat-interval=uint32 23
+
+[org/gnome/desktop/peripherals/touchpad]
+disable-while-typing=false
+edge-scrolling-enabled=false
+speed=0.0
+tap-to-click=false
+two-finger-scrolling-enabled=true
+
+[org/gnome/desktop/privacy]
+old-files-age=uint32 30
+recent-files-max-age=-1
+
+[org/gnome/desktop/screensaver]
+color-shading-type='solid'
+picture-options='zoom'
+picture-uri='file:///home/ashkan/.local/share/backgrounds/2024-06-23-10-52-06-adwaita-l.jpg'
+primary-color='#000000000000'
+secondary-color='#000000000000'
+
+[org/gnome/desktop/search-providers]
+sort-order=['org.gnome.Contacts.desktop', 'org.gnome.Documents.desktop', 'org.gnome.Nautilus.desktop']
+
+[org/gnome/desktop/session]
+idle-delay=uint32 300
+
+[org/gnome/desktop/sound]
+allow-volume-above-100-percent=true
+
+[org/gnome/desktop/wm/keybindings]
+maximize=@as []
+minimize=['<Super>Down']
+move-to-workspace-1=@as []
+move-to-workspace-2=@as []
+move-to-workspace-3=@as []
+move-to-workspace-4=@as []
+move-to-workspace-last=@as []
+move-to-workspace-left=['<Shift><Super>Home']
+move-to-workspace-right=['<Shift><Super>End']
+switch-applications=@as []
+switch-applications-backward=@as []
+switch-to-workspace-1=['<Control><Alt>1']
+switch-to-workspace-10=['<Super>0']
+switch-to-workspace-2=['<Control><Alt>2']
+switch-to-workspace-3=['<Control><Alt>3']
+switch-to-workspace-4=['<Control><Alt>4']
+switch-to-workspace-5=['<Control><Alt>5']
+switch-to-workspace-6=['<Control><Alt>6']
+switch-to-workspace-7=['<Super>7']
+switch-to-workspace-8=['<Super>8']
+switch-to-workspace-9=['<Super>9']
+switch-to-workspace-left=['<Control><Alt>Left']
+switch-to-workspace-right=['<Control><Alt>Right']
+switch-windows=['<Alt>Tab']
+switch-windows-backward=['<Shift><Alt>Tab']
+toggle-maximized=['<Super>Up']
+unmaximize=@as []
+
+[org/gnome/desktop/wm/preferences]
+action-middle-click-titlebar='none'
+button-layout='appmenu:minimize,close'
+focus-mode='click'
+workspace-names=@as []
+
+[org/gnome/epiphany]
+ask-for-default=false
+
+[org/gnome/epiphany/state]
+is-maximized=true
+window-size=(1920, 1168)
+
+[org/gnome/evince]
+document-directory=@ms 'file:///home/ashkan/Desktop/spring%2025/spring%2025%20registration'
+
+[org/gnome/evince/default]
+continuous=true
+dual-page=false
+dual-page-odd-left=false
+enable-spellchecking=true
+fullscreen=false
+inverted-colors=false
+show-sidebar=true
+sidebar-page='thumbnails'
+sidebar-size=132
+sizing-mode='free'
+window-ratio=(2.0001345972929006, 1.363550013387258)
+zoom=0.85664077814176287
+
+[org/gnome/evolution-data-server]
+migrated=true
+
+[org/gnome/font-manager]
+compare-background-color='rgb(255,255,255)'
+compare-foreground-color='rgb(0,0,0)'
+compare-list=@as []
+content-pane-position=396
+google-fonts-background-color='rgb(255,255,255)'
+google-fonts-foreground-color='rgb(0,0,0)'
+google-fonts-preview-mode='waterfall'
+google-fonts-preview-text='سلام'
+is-maximized=false
+language-filter-list=@as []
+preview-mode='lorem-ipsum'
+preview-page=1
+preview-text="    The quick brown fox jumps over the lazy dog.\n\n    ABCDEFGHIJKLMNOPQRSTUVWXYZ\n    abcdefghijklmnopqrstuvwxyz\n    1234567890.:,;(*!?')\n\n    "
+selected-category='0'
+selected-font='49'
+window-position=(26, 23)
+window-size=(1405, 991)
+
+[org/gnome/font-manager/font-viewer]
+window-position=(26, 23)
+window-size=(763, 521)
+
+[org/gnome/gnome-system-monitor]
+current-tab='resources'
+maximized=false
+network-total-in-bits=false
+show-dependencies=false
+show-whose-processes='user'
+window-height=777
+window-state=(1101, 829, 26, 23)
+window-width=1131
+
+[org/gnome/gnome-system-monitor/disktreenew]
+col-6-visible=true
+col-6-width=0
+
+[org/gnome/gnome-system-monitor/proctree]
+col-26-visible=false
+col-26-width=0
+columns-order=[0, 1, 2, 3, 4, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 7]
+sort-col=8
+sort-order=0
+
+[org/gnome/maps]
+last-viewed-location=[33.636046967949305, 35.093026098530146]
+map-type='MapsStreetSource'
+transportation-type='pedestrian'
+window-maximized=true
+zoom-level=7
+
+[org/gnome/mutter]
+experimental-features=['scale-monitor-framebuffer']
+workspaces-only-on-primary=false
+
+[org/gnome/nautilus/compression]
+default-compression-format='zip'
+
+[org/gnome/nautilus/preferences]
+default-folder-viewer='icon-view'
+migrated-gtk-settings=true
+search-filter-time-type='last_modified'
+
+[org/gnome/nautilus/window-state]
+initial-size=(1311, 982)
+initial-size-file-chooser=(890, 550)
+maximized=false
+
+[org/gnome/nm-applet/eap/2b1beb22-8ddb-4cf4-81f8-f286f47d1de8]
+ignore-ca-cert=true
+ignore-phase2-ca-cert=false
+
+[org/gnome/nm-applet/eap/2b44ab10-7bf3-4500-86bc-3bfa5869468d]
+ignore-ca-cert=true
+ignore-phase2-ca-cert=false
+
+[org/gnome/nm-applet/eap/324801b2-1348-4916-91dd-54c9dda3a03c]
+ignore-ca-cert=true
+ignore-phase2-ca-cert=false
+
+[org/gnome/nm-applet/eap/781e2a5f-fd5e-48ff-ae46-6778c56a6509]
+ignore-ca-cert=true
+ignore-phase2-ca-cert=false
+
+[org/gnome/nm-applet/eap/95b9b900-148a-4706-b343-c778032bb1e4]
+ignore-ca-cert=true
+ignore-phase2-ca-cert=false
+
+[org/gnome/nm-applet/eap/a4b2d3d7-45ad-4c77-970d-4f7eeea9c095]
+ignore-ca-cert=true
+ignore-phase2-ca-cert=false
+
+[org/gnome/nm-applet/eap/c6ba5b89-93d6-4dba-9ccb-3804cb8a9614]
+ignore-ca-cert=true
+ignore-phase2-ca-cert=false
+
+[org/gnome/nm-applet/eap/dd3a8e4b-2cce-4a07-8f8c-1086a1ee17a7]
+ignore-ca-cert=true
+ignore-phase2-ca-cert=false
+
+[org/gnome/portal/filechooser/ar.xjuan.Cambalache]
+last-folder-path='/home/ashkan/Projects/UI-tests'
+
+[org/gnome/portal/filechooser/brave-browser]
+last-folder-path='/home/ashkan/Downloads'
+
+[org/gnome/portal/filechooser/com.github.Eloston.UngoogledChromium]
+last-folder-path='/home/ashkan/Desktop/fall 24/foss club fall 24'
+
+[org/gnome/portal/filechooser/com.github.IsmaelMartinez.teams_for_linux]
+last-folder-path='/home/ashkan/Downloads'
+
+[org/gnome/portal/filechooser/com.usebottles.bottles]
+last-folder-path='/home/ashkan/.var/app/com.usebottles.bottles/data/bottles/bottles/lockdown-browser/drive_c/Program Files (x86)/Respondus/LockDown Browser'
+
+[org/gnome/portal/filechooser/com.usebruno.app.Bruno]
+last-folder-path='/home/ashkan/Desktop/fall 24/fall 24 sideprojects/study-stream/backend/notes/bruno_tests'
+
+[org/gnome/portal/filechooser/drawio]
+last-folder-path='/home/ashkan/Desktop/fall 24/fall 24 sideprojects/flirtify/docs'
+
+[org/gnome/portal/filechooser/obsidian]
+last-folder-path='/home/ashkan/Downloads'
+
+[org/gnome/portal/filechooser/org.gabmus.gfeeds]
+last-folder-path='/home/ashkan/Downloads'
+
+[org/gnome/portal/filechooser/org.gnome.Settings]
+last-folder-path='/home/ashkan/Pictures'
+
+[org/gnome/portal/filechooser/org.kde.kdenlive]
+last-folder-path='/home/ashkan/Videos'
+
+[org/gnome/portal/filechooser/org.olivevideoeditor.Olive]
+last-folder-path='/home/ashkan/Videos'
+
+[org/gnome/portal/filechooser/restfox]
+last-folder-path='/home/ashkan/Desktop/fall 24/fall 24 sideprojects/study-stream/backend/backend/api_tests'
+
+[org/gnome/settings-daemon/plugins/color]
+night-light-schedule-automatic=false
+
+[org/gnome/settings-daemon/plugins/media-keys]
+calculator=['<Control><Alt>c']
+control-center=['<Super>i']
+custom-keybindings=['/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom1/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom2/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom3/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom4/']
+home=['<Control><Alt>e']
+www=['<Control><Alt>b']
+
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0]
+binding='<Control><Alt>t'
+command='kgx'
+name='console'
+
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom1]
+binding='<Control><Alt>n'
+command='gnome-text-editor -n'
+name='text editor'
+
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom2]
+binding='<Super>period'
+command='gnome-characters'
+name='emoji picker'
+
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom3]
+binding='<Super>d'
+command='nerd-dictation begin --simulate-input-tool=DOTOOL'
+name='start dictation'
+
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom4]
+binding='<Super>e'
+command='nerd-dictation end'
+name='end dictation'
+
+[org/gnome/settings-daemon/plugins/power]
+ambient-enabled=false
+idle-dim=false
+power-button-action='nothing'
+sleep-inactive-ac-type='nothing'
+sleep-inactive-battery-type='nothing'
+
+[org/gnome/shell]
+app-picker-layout=[{'bssh.desktop': <{'position': <0>}>, 'org.gnome.Contacts.desktop': <{'position': <1>}>, 'org.gnome.Weather.desktop': <{'position': <2>}>, 'org.gnome.clocks.desktop': <{'position': <3>}>, 'org.gnome.Maps.desktop': <{'position': <4>}>, 'bvnc.desktop': <{'position': <5>}>, 'avahi-discover.desktop': <{'position': <6>}>, 'org.gnome.Totem.desktop': <{'position': <7>}>, 'org.gnome.Calculator.desktop': <{'position': <8>}>, 'org.gnome.Snapshot.desktop': <{'position': <9>}>, 'simple-scan.desktop': <{'position': <10>}>, 'org.gnome.Settings.desktop': <{'position': <11>}>, 'com.mattjakeman.ExtensionManager.desktop': <{'position': <12>}>, 'org.gnome.Extensions.desktop': <{'position': <13>}>, 'yelp.desktop': <{'position': <14>}>, 'lstopo.desktop': <{'position': <15>}>, 'htop.desktop': <{'position': <16>}>, 'libreoffice-startcenter.desktop': <{'position': <17>}>, 'libreoffice-base.desktop': <{'position': <18>}>, 'libreoffice-calc.desktop': <{'position': <19>}>, 'org.mozilla.Thunderbird.desktop': <{'position': <20>}>, 'org.gnome.Software.desktop': <{'position': <21>}>, 'org.gnome.Connections.desktop': <{'position': <22>}>, 'emacsclient.desktop': <{'position': <23>}>}, {'libreoffice-draw.desktop': <{'position': <0>}>, 'libreoffice-impress.desktop': <{'position': <1>}>, 'libreoffice-math.desktop': <{'position': <2>}>, 'libreoffice-writer.desktop': <{'position': <3>}>, 'qv4l2.desktop': <{'position': <4>}>, 'qvidcap.desktop': <{'position': <5>}>, 'ca.desrt.dconf-editor.desktop': <{'position': <6>}>, 'org.gnome.Tour.desktop': <{'position': <7>}>, 'org.gnome.Shotwell.desktop': <{'position': <8>}>, 'org.inkscape.Inkscape.desktop': <{'position': <9>}>, 'electron28.desktop': <{'position': <10>}>, 'org.gnome.Epiphany.desktop': <{'position': <11>}>, 'android-studio.desktop': <{'position': <12>}>, 'org.gnome.Calendar.desktop': <{'position': <13>}>, 'vlc.desktop': <{'position': <14>}>, 'org.gnome.Builder.desktop': <{'position': <15>}>, 'electron29.desktop': <{'position': <16>}>, 'emacs.desktop': <{'position': <17>}>, 'org.gabmus.gfeeds.desktop': <{'position': <18>}>, 'io.element.Element.desktop': <{'position': <19>}>, 'org.gnome.Loupe.desktop': <{'position': <20>}>, 'org.gnome.Logs.desktop': <{'position': <21>}>, 'org.gnome.Console.desktop': <{'position': <22>}>}, {'com.usebottles.bottles.desktop': <{'position': <0>}>, 'org.gnome.Characters.desktop': <{'position': <1>}>, 'org.gnome.font-viewer.desktop': <{'position': <2>}>, 'org.gnome.Evince.desktop': <{'position': <3>}>, 'org.gnome.baobab.desktop': <{'position': <4>}>, 'org.gnome.DiskUtility.desktop': <{'position': <5>}>, 'filezilla.desktop': <{'position': <6>}>, 'org.gnome.Polari.desktop': <{'position': <7>}>, 'org.gnome.SoundRecorder.desktop': <{'position': <8>}>, 'org.telegram.desktop.desktop': <{'position': <9>}>, 'com.github.Eloston.UngoogledChromium.desktop': <{'position': <10>}>, 'fluid.desktop': <{'position': <11>}>, 'vim.desktop': <{'position': <12>}>, 'ar.xjuan.Cambalache.desktop': <{'position': <13>}>, 'org.gnome.Glade.desktop': <{'position': <14>}>, 'org.gnome.tweaks.desktop': <{'position': <15>}>, 'com.usebruno.app.Bruno.desktop': <{'position': <16>}>, 'org.kde.kclock.desktop': <{'position': <17>}>, 'gimp.desktop': <{'position': <18>}>, 'gparted.desktop': <{'position': <19>}>, 'org.gtk.Demo4.desktop': <{'position': <20>}>, 'htmldoc.desktop': <{'position': <21>}>, 'org.gtk.IconBrowser4.desktop': <{'position': <22>}>, 'io.lmms.LMMS.desktop': <{'position': <23>}>}, {'wine-Programs-Respondus-LockDown Browser.desktop': <{'position': <0>}>, 'cups.desktop': <{'position': <1>}>, 'nvim.desktop': <{'position': <2>}>, 'org.gtk.gtk4.NodeEditor.desktop': <{'position': <3>}>, 'com.obsproject.Studio.desktop': <{'position': <4>}>, 'org.kde.okular.desktop': <{'position': <5>}>, 'jconsole-java-openjdk.desktop': <{'position': <6>}>, 'jshell-java-openjdk.desktop': <{'position': <7>}>, 'virtualbox.desktop': <{'position': <8>}>, 'poedit_poedit.desktop': <{'position': <9>}>, 'org.gtk.PrintEditor4.desktop': <{'position': <10>}>, 'assistant.desktop': <{'position': <11>}>, 'designer.desktop': <{'position': <12>}>, 'linguist.desktop': <{'position': <13>}>, 'qdbusviewer.desktop': <{'position': <14>}>, 'stoken-gui.desktop': <{'position': <15>}>, 'stoken-gui-small.desktop': <{'position': <16>}>, 'cmake-gui.desktop': <{'position': <17>}>, 'org.gnome.SystemMonitor.desktop': <{'position': <18>}>, 'com.github.IsmaelMartinez.teams_for_linux.desktop': <{'position': <19>}>, 'texstudio.desktop': <{'position': <20>}>, 'org.gtk.WidgetFactory4.desktop': <{'position': <21>}>, 'winetricks.desktop': <{'position': <22>}>, 'xdvi.desktop': <{'position': <23>}>}, {'drawio.desktop': <{'position': <0>}>, 'nl.hjdskes.gcolor3.desktop': <{'position': <1>}>, 'electron30.desktop': <{'position': <2>}>, 'electron31.desktop': <{'position': <3>}>, 'electron32.desktop': <{'position': <4>}>, 'electron33.desktop': <{'position': <5>}>, 'firefox.desktop': <{'position': <6>}>, 'com.github.FontManager.FontManager.desktop': <{'position': <7>}>, 'com.github.FontManager.FontViewer.desktop': <{'position': <8>}>, 'org.gnome.Fractal.desktop': <{'position': <9>}>, 'org.gnome.GHex.desktop': <{'position': <10>}>, 'globalprotect.desktop': <{'position': <11>}>, 'gnome-db.desktop': <{'position': <12>}>, 'gnome-testing-releases.desktop': <{'position': <13>}>, 'google-earth-pro.desktop': <{'position': <14>}>, 'org.gnome.GPaste.Ui.desktop': <{'position': <15>}>, 'org.gnome.GPaste.Preferences.desktop': <{'position': <16>}>, 'guvcview.desktop': <{'position': <17>}>, 'org.kde.kdenlive.desktop': <{'position': <18>}>, 'org.keepassxc.KeePassXC.desktop': <{'position': <19>}>, 'localsend.desktop': <{'position': <20>}>, 'nvtop.desktop': <{'position': <21>}>, 'jconsole-java21-openjdk.desktop': <{'position': <22>}>, 'jshell-java21-openjdk.desktop': <{'position': <23>}>}, {'org.openshot.OpenShot.desktop': <{'position': <0>}>, 'p3x-onenote.desktop': <{'position': <1>}>, 'org.freedesktop.MalcontentControl.desktop': <{'position': <2>}>, 'pidgin.desktop': <{'position': <3>}>, 'spotify.desktop': <{'position': <4>}>, 'org.stellarium.Stellarium.desktop': <{'position': <5>}>, 'torbrowser.desktop': <{'position': <6>}>, 'torbrowser-settings.desktop': <{'position': <7>}>, 'code.desktop': <{'position': <8>}>, 'xgps.desktop': <{'position': <9>}>, 'xgpsspeed.desktop': <{'position': <10>}>, 'Zoom.desktop': <{'position': <11>}>}]
+disable-user-extensions=false
+disabled-extensions=['another-window-session-manager@gmail.com', 'dash-to-dock@micxgx.gmail.com', 'reorder-workspaces@jer.dev', 'window-list@gnome-shell-extensions.gcampax.github.com', 'windowsNavigator@gnome-shell-extensions.gcampax.github.com', 'drive-menu@gnome-shell-extensions.gcampax.github.com', 'system-monitor@gnome-shell-extensions.gcampax.github.com']
+enabled-extensions=['middleclickclose@paolo.tranquilli.gmail.com', 'clipboard-indicator@tudmotu.com', 'launch-new-instance@gnome-shell-extensions.gcampax.github.com']
+favorite-apps=['org.gnome.Nautilus.desktop', 'org.gnome.TextEditor.desktop', 'brave-browser.desktop']
+remember-mount-password=true
+welcome-dialog-last-shown-version='45.2'
+
+[org/gnome/shell/app-switcher]
+current-workspace-only=false
+
+[org/gnome/shell/extensions/another-window-session-manager]
+enable-restore-previous-session=true
+restore-previous-delay=1
+windows-mapping='[["Unknown",{"W1":{"windowTitle":null,"xid":"W1","windowStableSequence":2}}],["/usr/share/applications/code.desktop",{"0x600003":{"windowTitle":"Visual Studio Code","xid":"0x600003","windowStableSequence":16}}],["/var/lib/snapd/desktop/applications/spotify_spotify.desktop",{"0x600003":{"windowTitle":"Spotify","xid":"0x600003","windowStableSequence":6}}],["/var/lib/flatpak/exports/share/applications/com.mattjakeman.ExtensionManager.desktop",{"W2":{"windowTitle":null,"xid":"W2","windowStableSequence":3}}],["/var/lib/flatpak/exports/share/applications/ar.xjuan.Cambalache.desktop",{"W8":{"windowTitle":null,"xid":"W8","windowStableSequence":9}}],["/usr/share/applications/discord.desktop",{"0x3e00003":{"windowTitle":"Discord Updater","xid":"0x3e00003","windowStableSequence":10},"0x3e0000a":{"windowTitle":"Discord","xid":"0x3e0000a","windowStableSequence":12}}],["/usr/share/applications/obsidian.desktop",{"0x1800003":{"windowTitle":"obsidian-backup - Obsidian v1.5.3","xid":"0x1800003","windowStableSequence":17},"0x1800005":{"windowTitle":"obsidian","xid":"0x1800005","windowStableSequence":18},"0x1800006":{"windowTitle":"obsidian","xid":"0x1800006","windowStableSequence":19}}],["/usr/share/applications/io.element.Element.desktop",{"0x2e00003":{"windowTitle":"Element","xid":"0x2e00003","windowStableSequence":13}}],["/usr/share/applications/firefox.desktop",{"W7":{"windowTitle":null,"xid":"W7","windowStableSequence":8}}],["/usr/share/applications/org.gnome.clocks.desktop",{"W47":{"windowTitle":null,"xid":"W47","windowStableSequence":48}}],["/var/lib/flatpak/exports/share/applications/org.gnome.Builder.desktop",{"W6":{"windowTitle":null,"xid":"W6","windowStableSequence":7}}],["/usr/share/applications/org.gnome.Nautilus.desktop",{"W30":{"windowTitle":null,"xid":"W30","windowStableSequence":31}}],["/usr/share/applications/org.gnome.Console.desktop",{"W5":{"windowTitle":null,"xid":"W5","windowStableSequence":6}}],["/usr/share/applications/vlc.desktop",{"0x5600006":{"windowTitle":"VLC media player","xid":"0x5600006","windowStableSequence":37}}],["/usr/share/applications/org.gnome.font-viewer.desktop",{"W13":{"windowTitle":null,"xid":"W13","windowStableSequence":14}}],["/usr/share/applications/org.inkscape.Inkscape.desktop",{"W12":{"windowTitle":null,"xid":"W12","windowStableSequence":13}}],["/usr/share/applications/org.gnome.FontManager.desktop",{"W25":{"windowTitle":null,"xid":"W25","windowStableSequence":26}}],["/usr/share/applications/org.gnome.tweaks.desktop",{"W23":{"windowTitle":null,"xid":"W23","windowStableSequence":24}}],["/usr/share/applications/libreoffice-writer.desktop",{"W17":{"windowTitle":null,"xid":"W17","windowStableSequence":18}}]]'
+
+[org/gnome/shell/extensions/clipboard-indicator]
+private-mode-binding=['<Control>F8']
+toggle-menu=['<Alt>Insert']
+
+[org/gnome/shell/extensions/dash-to-dock]
+apply-custom-theme=true
+background-opacity=0.80000000000000004
+custom-theme-shrink=true
+dash-max-icon-size=32
+dock-fixed=true
+dock-position='LEFT'
+extend-height=true
+height-fraction=0.90000000000000002
+icon-size-fixed=false
+isolate-monitors=false
+isolate-workspaces=true
+middle-click-action='launch'
+preferred-monitor=-2
+preferred-monitor-by-connector='eDP-1'
+preview-size-scale=0.0
+scroll-action='do-nothing'
+shift-click-action='minimize'
+shift-middle-click-action='launch'
+show-favorites=true
+show-mounts-network=true
+show-running=true
+show-show-apps-button=false
+show-trash=false
+show-windows-preview=true
+workspace-agnostic-urgent-windows=true
+
+[org/gnome/shell/extensions/reorder-workspaces]
+move-workspace-next=['<Control><Super>Down']
+move-workspace-prev=['<Control><Super>Up']
+
+[org/gnome/shell/keybindings]
+switch-to-application-1=@as []
+switch-to-application-2=@as []
+switch-to-application-3=@as []
+switch-to-application-4=@as []
+switch-to-application-5=@as []
+switch-to-application-6=@as []
+switch-to-application-7=@as []
+switch-to-application-8=@as []
+switch-to-application-9=@as []
+
+[org/gnome/shell/weather]
+automatic-location=true
+locations=[<(uint32 2, <('El Paso', 'KELP', true, [(0.55520862566738582, -1.8566085304016371)], [(0.5542942302189735, -1.8585475562940177)])>)>]
+
+[org/gnome/shell/world-clocks]
+locations=[<(uint32 2, <('Moscow', 'KPUW', true, [(0.81583476823675971, -2.043950234995239)], [(0.81563403791948774, -2.0420381046266312)])>)>, <(uint32 2, <('London', 'CYXU', true, [(0.75107334895712896, -1.4163346879933985)], [(0.75020068433113174, -1.4180800172453927)])>)>, <(uint32 2, <('Barcelona', 'LEBL', true, [(0.72053008704722821, 0.036070143692313643)], [(0.72227541629922254, 0.038106349517445362)])>)>, <(uint32 2, <('Moscow', 'UUWW', true, [(0.97127572873484425, 0.65042604039431762)], [(0.97305983920281813, 0.65651530216830811)])>)>, <(uint32 2, <('Barcelona', 'SVBC', true, [(0.17656914847785715, -1.1289371320139014)], [(0.17686002505099455, -1.1292280260403311)])>)>]
+
+[org/gnome/shotwell/crop-settings]
+last-crop-height=1
+last-crop-menu-choice=1
+last-crop-width=1
+
+[org/gnome/shotwell/preferences/export]
+constraint='DIMENSIONS'
+export-format-mode='SPECIFIED'
+export-metadata=true
+photo-file-format='PNG'
+quality='MEDIUM'
+scale=6000
+
+[org/gnome/shotwell/preferences/ui]
+pin-toolbar-state=false
+
+[org/gnome/shotwell/preferences/window]
+direct-height=1131
+direct-maximize=false
+direct-width=1920
+
+[org/gnome/shotwell/printing]
+content-height=13.0
+content-layout=3
+content-ppi=600
+content-units=2
+content-width=16.823529411764707
+images-per-page=1
+match-aspect-ratio=true
+print-titles=false
+size-selection=11
+titles-font='Sans Bold 12'
+
+[org/gnome/software]
+check-timestamp=int64 1739037015
+first-run=false
+flatpak-purge-timestamp=int64 1738984766
+install-timestamp=int64 1738259055
+security-timestamp=int64 1734192551726524
+update-notification-timestamp=int64 1738259063
+
+[org/gnome/tweaks]
+show-extensions-notice=false
+
+[org/gtk/gtk4/settings/color-chooser]
+custom-colors=[(0.75, 0.25, 0.25, 1.0), (0.7764706015586853, 0.50980395078659058, 0.57254904508590698, 1.0), (0.75294119119644165, 0.75294119119644165, 0.75294119119644165, 1.0), (1.0, 0.84313726425170898, 0.0, 1.0), (0.78823530673980713, 0.51372551918029785, 0.46274510025978088, 1.0), (0.78431373834609985, 0.50980395078659058, 0.54901963472366333, 1.0)]
+selected-color=(true, 0.96470588445663452, 0.82745099067687988, 0.17647059261798859, 1.0)
+
+[org/gtk/gtk4/settings/debug]
+inspector-warning=false
+
+[org/gtk/gtk4/settings/emoji-chooser]
+recent-emoji=[(([uint32 129760], 'melting face', ['disappear', 'dissolve', 'liquid', 'melt'], uint32 0), uint32 0)]
+
+[org/gtk/gtk4/settings/file-chooser]
+date-format='regular'
+location-mode='path-bar'
+show-hidden=true
+show-size-column=true
+show-type-column=true
+sidebar-width=140
+sort-column='name'
+sort-directories-first=false
+sort-order='ascending'
+type-format='category'
+view-type='grid'
+window-size=(1441, 820)
+
+[org/gtk/settings/color-chooser]
+custom-colors=[(0.28627450980392155, 0.6588235294117647, 0.20784313725490197, 1.0)]
+selected-color=(true, 1.0, 1.0, 1.0, 1.0)
+
+[org/gtk/settings/file-chooser]
+clock-format='24h'
+date-format='regular'
+location-mode='path-bar'
+show-hidden=false
+show-size-column=true
+show-type-column=true
+sidebar-width=170
+sort-column='name'
+sort-directories-first=false
+sort-order='ascending'
+type-format='category'
+window-position=(26, 23)
+window-size=(1203, 902)
